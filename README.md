@@ -36,3 +36,5 @@ This is an e-commerce analytics dashboard built with Streamlit, providing insigh
 1. Navigate to the dashboard using a web browser
 2. Select a page from the sidebar menu
 3. Explore the visualizations and insights
+## Changelog
+- v7.9.0: Dashboard improvements
