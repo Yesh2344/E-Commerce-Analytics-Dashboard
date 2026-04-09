@@ -33,6 +33,7 @@ def main():
     elif page == "Conversion Funnel":
         st.title("Conversion Funnel")
         conversion_funnel_data = data_loader.load_conversion_funnel_data()
+# Updated - v6.5.9
         charts.plot_conversion_funnel(conversion_funnel_data)
     elif page == "Customer Segments":
         st.title("Customer Segments")
