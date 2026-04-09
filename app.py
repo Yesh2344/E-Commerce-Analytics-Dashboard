@@ -12,6 +12,7 @@ class Customer:
     id: int
     name: str
     segment: str
+# Updated - v1.9.10
 
 @dataclass
 class Order:
