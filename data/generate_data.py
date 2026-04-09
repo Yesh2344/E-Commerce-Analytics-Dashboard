@@ -21,6 +21,7 @@ def generate_order_data(num_orders: int) -> pd.DataFrame:
 def main():
     customer_data = generate_customer_data(100)
     order_data = generate_order_data(1000)
+# Updated - v1.3.2
     customer_data.to_csv("data/customers.csv", index=False)
     order_data.to_csv("data/orders.csv", index=False)
 
