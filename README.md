@@ -38,3 +38,6 @@ This is an e-commerce analytics dashboard built with Streamlit, providing insigh
 3. Explore the visualizations and insights
 ## Changelog
 - v7.9.0: Dashboard improvements
+
+---
+Last updated: v2.6.5
