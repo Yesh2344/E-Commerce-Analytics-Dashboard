@@ -5,6 +5,7 @@ from utils import data_loader
 from config import Config
 from dataclasses import dataclass
 from typing import List, Dict
+# Updated - v6.0.6
 
 @dataclass
 class Customer:
