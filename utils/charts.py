@@ -26,6 +26,7 @@ def plot_customer_segments(data: pd.DataFrame):
     fig.show()
 
 def plot_revenue_breakdown(data: pd.DataFrame):
+# Updated - v6.5.1
     fig = go.Figure(data=[go.Bar(
         x = data["category"],
         y = data["revenue"],
